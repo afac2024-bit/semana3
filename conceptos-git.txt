@@ -1,0 +1,8 @@
+Repositorio:
+Es la carpeta donde Git guarda el historial completo de todos los cambios realizados en un proyecto. Puede estar en tu computadora (local) o en línea (como GitHub).
+
+Commit:
+Es una fotografía del estado del proyecto en un momento específico. Cada commit guarda los cambios realizados y un mensaje que describe qué se modificó.
+
+Push:
+Es el comando que envía los commits guardados localmente hacia el repositorio remoto en GitHub, publicando así los cambios en línea.

@@ -1,0 +1,3 @@
+¿Por qué es importante que los proyectos de software mantengan un registro de cambios usando herramientas como Git?
+
+Mantener un registro de cambios con herramientas como Git es fundamental porque permite rastrear exactamente qué se modificó, cuándo y por quién, lo que facilita encontrar y corregir errores. Además, si algo falla, es posible volver a una versión anterior estable del proyecto sin perder el trabajo realizado. En equipos de trabajo, Git permite que varias personas colaboren sin sobreescribirse mutuamente. También funciona como una bitácora de decisiones técnicas que da contexto sobre la evolución del proyecto, lo cual es clave para la organización y la calidad del software.
