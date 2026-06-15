@@ -1,0 +1,14 @@
+Ejemplo de reporte enviado al servidor:
+
+Tipo: Ambiente
+Descripción: Acumulación de residuos en una zona comunitaria.
+
+Respuesta del servidor:
+{
+  "mensaje": "Reporte registrado",
+  "reporte": {
+    "id": 2,
+    "tipo": "Ambiente",
+    "descripcion": "Acumulación de residuos en una zona comunitaria"
+  }
+}
